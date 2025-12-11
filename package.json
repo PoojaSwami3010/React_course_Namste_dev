@@ -1,0 +1,41 @@
+{
+  "name": "react",
+  "version": "0.0.0",
+  "private": false,
+  "dependencies": {
+    "@babel/preset-react": "^7.28.5",
+    "@reduxjs/toolkit": "^2.9.0",
+    "@tailwindcss/postcss": "^4.1.13",
+    "@testing-library/jest-dom": "^6.9.1",
+    "react": "^18.1.0",
+    "react-dom": "^18.1.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.6.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "jest",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "autoprefixer": "^10.4.21",
+    "jest": "^27.5.1",
+    "postcss": "^8.5.6",
+    "react-scripts": "latest",
+    "tailwindcss": "^3.4.17"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
